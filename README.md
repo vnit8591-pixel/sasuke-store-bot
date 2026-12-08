@@ -1,0 +1,1 @@
+# sasuke-store-bot
